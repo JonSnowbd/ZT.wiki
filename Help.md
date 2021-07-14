@@ -1,0 +1,1 @@
+For help with ZT join the [Zig discord](https://discord.gg/WQ2HWkuxVJ) and give @Aetherwind#8836 a ping. I'll be around to help eventually.
