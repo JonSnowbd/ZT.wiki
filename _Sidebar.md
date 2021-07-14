@@ -1,0 +1,6 @@
+- [Home](https://github.com/JonSnowbd/ZT/wiki)
+- [Install](https://github.com/JonSnowbd/ZT/wiki/Installation)
+    - [Submodule](https://github.com/JonSnowbd/ZT/wiki/Submoduling)
+    - [Zigmod](https://github.com/JonSnowbd/ZT/wiki/Zigmod)
+- [Features](https://github.com/JonSnowbd/ZT/wiki/Features)
+- [Help](https://github.com/JonSnowbd/ZT/wiki/Features)
