@@ -33,3 +33,4 @@ GLFWAPI int _glfwPlatformPollJoystick(_GLFWjoystick *, int)
 ```
 
 That will give you a working ZT install that passes `zig build` without compilation errors. It just wont have Gamepad or Joystick support.  (Thats an upstream issue with GLFW)
+
